@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+:root{
+    --yellow: hsl(47, 88%, 63%);
+    --white: hsl(0, 0%, 100%);
+    --gray-500: hsl(0, 0%, 42%);
+    --gray-950: hsl(0, 0%, 7%);
+    --font-title: 24px;
+    --font-title-sm: 20px;
+    --font-body: 16px;
+    --font-body-sm: 14px;
+    --font-body-extra-sm: 12px;
+    --font-family: 'Figtree', sans-serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    background-color: var(--yellow);
+}
+.container{
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    width: 384px;
+    /* height: 522px; */
+    background-color: var(--white);
+    border: 2px solid var(--gray-950);
+    padding: 24px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 8px 8px var(--gray-950);
+    font-family: var(--font-family);
+    color: var(--gray-950);
+    transition: box-shadow 0.3s ease;
+}
+.articleImg img{
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+.subHeading{
+    font-size: var(--font-body-sm);
+    font-weight: bold;
+    background-color: var(--yellow);
+    width: 82px;
+    /* height: 29px; */
+    padding: 4px 12px; 
+    border-radius: 4px;
+    line-height:1.5;
+}
+.date, .bdTxt, .userName{
+    font-size: var(--font-body-sm);
+
+}
+.subHeading, .bdTxt, .userName, .heading{
+    margin-bottom: 15px;
+}
+
+.heading{
+    font-size: var(--font-title);
+    font-weight: bold;
+    transition: color 0.3s ease;
+    margin-top:10px ;
+}
+.bdTxt{
+    font-size: var(--font-body);
+}
+.date, .bdTxt{
+    color: var(--gray-500);
+
+}
+.userProfile{
+    display: flex;
+    align-items:  center;
+    gap: 10px;
+}
+.profileImg{
+    width: 32px;
+    border-radius: 50%;
+   
+}
+.userName{
+    margin: 0;
+}
+
+.userName, .date{
+    font-weight: bold;
+}
+
+/* ---------- interaction ---------- */
+.card:hover{
+    box-shadow: 12px 12px var(--gray-950);
+    cursor: pointer;
+}
+
+.card:hover .heading{
+    color: var(--yellow);
+}
+
+
+
+@media (max-width: 400px){
+.card{
+    width: 327px;
+}
+.subHeading, .date{
+    font-size: var(--font-body-extra-sm);
+}
+.heading{
+    font-size: var(--font-title-sm);
+}
+.bdTxt, .userName{
+    font-size: var(--font-body-sm);
+}
+}
